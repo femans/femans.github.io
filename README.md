@@ -1,3 +1,3 @@
-[Curriculum Vitae](Resume-Frido-Emans-2024.pdf)
+[Curriculum Vitae](Frido_Emans_CV.pdf)
 
-<embed src="Resume-Frido-Emans-2024.pdf" width="100%" height="600px" type="application/pdf">
+<embed src="Frido_Emans_CV.pdf" width="100%" height="600px" type="application/pdf">
